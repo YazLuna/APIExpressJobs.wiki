@@ -25,5 +25,3 @@
 # Cambios
 1. Cada vez que se realiza un cambios se deben hacer todos los pasos del control de cambios
 2. Cada cambio debe ser aceptado y revisado por todos los integrantes.
-
-[Diagrama de Flujo de liberación de código](https://drive.google.com/file/d/1eTmIS2V2Eg-dyYFVBvSrtvcSHnqLq_TZ/view?usp=sharing)
