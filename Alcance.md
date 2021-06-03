@@ -6,35 +6,34 @@ Se seguirá una construcción basada en casos de uso por actores los cuales ser�
 * CU-A-1 Consultar cuentas
 * CU-A-2 Bloquear cuenta
 * CU-A-3 Desbloquear cuenta
-* CU-A-4 Consultar servicios
-* CU-A-5 Bloquear servicio
-* CU-A-6 Desbloquear servicio
+* [CU-A-4 Consultar servicios](https://drive.google.com/file/d/126U6MJkoxt53R3qyXZAxIrEQ1smohOHe/view?usp=sharing)
+* [CU-A-5 Bloquear servicio](https://drive.google.com/file/d/1BeOLizJqpJMgAmIVv4UKMg_ekO0PirtM/view?usp=sharing)
+* [CU-A-6 Desbloquear servicio](https://drive.google.com/file/d/1qEFbjicaD7Iv3hJkMXxuEsgyecM1gvvG/view?usp=sharing)
 * CU-A-7 Consultar reportes 
 
 # Cliente 
-* CU-C-1: Solicitar servicio
-* CU-C-2: Consultar solicitudes  
-* CU-C-3: Cancelar Solicitud de servicio 
-* CU-C-4 Reportar servicio
-* CU-C-5:  Calificar trabajador 
+* [CU-C-1 Solicitar Servicio](https://drive.google.com/file/d/1tSAky5_n_w3ScBl4EEcJZIec9v0kHfDf/view?usp=sharing)
+* [CU-C-2 Consultar Solicitudes](https://drive.google.com/file/d/1EFtW6QzoE0h_XVDa6jQ1kzlpd7-uRZ3c/view?usp=sharing)
+* [CU-C-3 Cancelar Solicitud de servicio](https://drive.google.com/file/d/1YtCkjDH11FpDWrIJ7XTFecNVALLJY7Ic/view?usp=sharing)
+* [CU-C-4 Reportar servicio](https://drive.google.com/file/d/1ibjatjc3WXhO39ODqKZvPcV9x_2vzm7X/view?usp=sharing)
+* [CU-C-5 Calificar trabajador](https://drive.google.com/file/d/15O8_piZs1fljHNJHqPmr0KW4HLqSibx7/view?usp=sharing)
 * CU-C-6 Activar cuenta de trabajador 
 
 # Trabajador
-* CU-T-1: Consultar servicio ofrecido
-* CU-T-2: Editar los datos del servicio
-* CU-T-3: Eliminar Servicio
-* CU-T-4 Registrar servicio
-* CU-T-5: Cancelar pedido de servicio
-* CU-T-6: Calificar cliente
-* CU-T-7: Aceptar solicitud de servicio 
-* CU-T-8 Consultar solicitudes 
+* [CU-T-1 Consultar servicio ofrecido](https://drive.google.com/file/d/1xlJ0QTNg0wAIDAjEVhFCqiRJn6Usg_7g/view?usp=sharing)
+* [CU-T-2 Editar los datos del servicio](https://drive.google.com/file/d/1uegveDXCfvodMfH-gm3waPUfs92J96lq/view?usp=sharing)
+* [CU-T-3 Eliminar Servicio](https://drive.google.com/file/d/1lOWfKK3NyEvXDyKsPnPEsfyyhBamV-Lj/view?usp=sharing)
+* [CU-T-4 Registrar servicio ](https://drive.google.com/file/d/19uGkQo7ZB7Jh6RkV9O8aYjMiY-CiEd61/view?usp=sharing)
+* [CU-T-5 Cancelar pedido de servicio](https://drive.google.com/file/d/1oogf6W8uz_rLr9G8oaUPNw5jThlF3SO9/view?usp=sharing)
+* [CU-T-6 Calificar cliente](https://drive.google.com/file/d/12ms5fb-HeX6MENoiqv6CZ6c5KKFne1lO/view?usp=sharing)
+* [CU-T-7 Aceptar solicitud de servicio](https://drive.google.com/file/d/1xUP8DzjzOctZLMj1QZ6Hb1U4UpXHSocD/view?usp=sharing)
+* [CU-T-8 Consultar solicitudes](https://drive.google.com/file/d/1KhkV7rRP4n6qyHLbhcY4tBVY75AYbp2n/view?usp=sharing)
 * CU-T-9 Administrar galería
 
-
 # Miembro ATE
-* CU-M-1: Crear cuenta 
-* CU-M-2: Editar cuenta
-* CU-M-3: eliminar cuenta 
-* CU-M-4: Enviar mensaje 
-* CU-M-5: Recuperar cuenta
-* CU-M-6: Cambiar contraseña
+* [CU-M-1 Crear cuenta](https://drive.google.com/file/d/1epnhODnhgIhouyaOccX8pd2iIV5hqU2s/view?usp=sharing)
+* [CU-M-2 Editar Cuenta](https://drive.google.com/file/d/1ZUlmtX19dRbs9kjRD5zBNh1KipwKNToP/view?usp=sharing)
+* [CU-M-3 Eliminar cuenta](https://drive.google.com/file/d/1auof9dq0RlBREPPbf_C372VJ3pQBI4b4/view?usp=sharing)
+* [CU-M-4 Enviar mensaje](https://drive.google.com/file/d/1GFZNRpFBte2zsQcTC8LhNU6hc-_3deNY/view?usp=sharing)
+* [CU-M-5: Recuperar cuenta](https://drive.google.com/file/d/1PDvDkCvR0HNaF18N47Czdlg5ujwAbbdS/view?usp=sharing)
+* [CU-M-6: Cambiar contraseña](https://drive.google.com/file/d/1U_S-3x_OpwgUx84qUogZ-GBY3ck5M7J-/view?usp=sharing)
